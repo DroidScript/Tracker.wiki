@@ -33,7 +33,7 @@ There are many reasons why we wanted to create a new tracker for DroidScript. He
 - Free.
 - Few-to-No nags to move to Pro.
 
-## Why <u>not</u>  _platformX_ ?
+## Why <u>not</u>&nbsp; _platformX_ ?
 
 There are many other issue tracking packages, each with their own value proposition. We have nothing against any other platform. In short, given all considerations, at this point in time, this GitHub resource seems to be the best solution for this product.
 
