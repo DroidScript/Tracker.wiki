@@ -22,7 +22,7 @@ We will still report and discuss issues in forums, but as soon as we know that a
 - Help the development team to prioritize, assign tasks, track progress, and ensure work gets properly moved through testing before production.
 - Further instill in the user community that issues are not lost into the ether - they are being processed : "and here is your ID to follow progress".
 
-See the [Why?](https://github.com/DroidScript/Tracker/wiki/Why%3F) wiki page for other notes about why this resource exists, and decisions made about why we are using GitHub rather than a different platform.
+See the [02 Why?](https://github.com/DroidScript/Tracker/wiki/02-Why%3F) wiki page for other notes about why this resource exists, and decisions made about why we are using GitHub rather than a different platform.
 
 ### Miscellaneous
 
