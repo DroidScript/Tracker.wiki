@@ -1,12 +1,14 @@
-This is a more detailed explanation of what this resource is, primarily an introduction to core team and those interested in platform development.
+### Welcome!
 
-<hr>
+This is an introduction for the core team and those interested in platform development.  
 
-### What this is and is not
+### Summary
 
-This GitHub repo has been created solely for the purpose of tracking tasks associated with the platform. It allows everyone to search for issues that have already been reported, to keep relevant notes in one place for each item, and to understand exactly where each item is in processing, from initial discussion and confirmation, to work in progress, beta status, and finally into production.
+This GitHub repo has been created solely for the purpose of tracking tasks associated with the platform. It is an Issue Tracker, for both bugs and enhancements, for app and docs.
 
-This is not a repo for pull requests for code and there is no code assocated with this repo. This is being used purely as a ticketing system and resource for the community to centralize reports. (A GitHub repo cannot be created without a PR section and some other required features that cannot be removed.)
+The resource allows everyone to search for issues that have already been reported, to keep relevant notes in one place for each item, and to understand exactly where each item is in processing, from initial discussion and confirmation, to work in progress, beta status, and finally into production.
+
+Pull requests for code are not processed. There is no code assocated with this repo. This is being used purely as a ticketing system and resource for the community to centralize reports. (A GitHub repo cannot be created without a PR section and some other required features that cannot be removed.)
 
 This does not replace the tracker for docs, which is used for both the documentation processing mechanisms as well as content. The new tracker is a higher level resource for users and the doc repo issues area is still a lower level resource for actual development. There will certainly be cross-over here.
 
@@ -19,6 +21,8 @@ We will still report and discuss issues in forums, but as soon as we know that a
 - Give all of us a single place to go and get a solid ticket ID that represents any issue, whether for app or docs. We can then use this ID as the canonical reference for a concept and for tracking the progress of that from start to finish. This also allows us to refer back from the ticket to discussions about the topic, and helps to eliminate that "whatever happened to that thing we talked about?".
 - Help the development team to prioritize, assign tasks, track progress, and ensure work gets properly moved through testing before production.
 - Further instill in the user community that issues are not lost into the ether - they are being processed : "and here is your ID to follow progress".
+
+See the [Why?](https://github.com/DroidScript/Tracker/wiki/Why%3F) wiki page for other notes about why this resource exists, and decisions made about why we are using GitHub rather than a different platform.
 
 ### Miscellaneous
 
